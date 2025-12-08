@@ -10,6 +10,7 @@ This project uses the built-in dataset from Scikit-Learn:
 
 ```python
 from sklearn.datasets import load_breast_cancer
+```
 
 ---
 
@@ -59,6 +60,7 @@ from sklearn.datasets import load_breast_cancer
 ---
 
 ## 🟦 Architecture Diagram (Simple)
+```
 
 ┌───────────────┐      ┌────────────────┐      ┌─────────────┐      ┌────────────────┐
 │   Dataset      │ ───► │   Preprocess   │ ───► │   SVM Model │ ───► │   Prediction    │
@@ -71,7 +73,7 @@ from sklearn.datasets import load_breast_cancer
                         │   (GridSearchCV)   │
                         └────────────────────┘
 
-
+```
 ---
 
 ## 📊 Results
@@ -82,6 +84,7 @@ from sklearn.datasets import load_breast_cancer
 - Confusion matrix and classification report included  
 
 ---
+
 
 
 
