@@ -6,45 +6,65 @@ The model uses Support Vector Machine (SVM) with feature scaling and GridSearchC
 🚀 Features
 
 Load dataset
+
 Preprocess & scale features
+
 Train SVM classifier
+
 Tune hyperparameters
+
 Predict and evaluate model
+
 Plot confusion matrix
+
 Display classification report
 
 📂 Dataset
 
 The dataset is included in Scikit-Learn:
+
 sklearn.datasets.load_breast_cancer()
 
 It contains:
 
 569 samples
+
 30 features
 
 Binary target:
 
 0 = malignant
+
 1 = benign
 
 🧠 Tech Stack
 
 Python
+
 NumPy
+
 Pandas
+
 Scikit-Learn
+
 Seaborn
+
 Matplotlib
 
 📘 Model Workflow
 
 Load dataset
+
 Create DataFrame
+
 Split into training/testing sets
+
 Scale training and testing data
+
 Train SVM model
+
 Hyperparameter tuning
+
 Evaluate the model
 
 
@@ -68,7 +88,10 @@ Input → Scaling → SVM Model → Prediction → Evaluation
 🏁 Results
 
 High accuracy SVM model
+
 Reduced false positives and false negatives
+
 Best hyperparameters found via GridSearchCV
+
 
 
