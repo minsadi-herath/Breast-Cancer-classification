@@ -13,8 +13,7 @@ from sklearn.datasets import load_breast_cancer
 
 ---
 
-
-## 📂 Dataset Details
+# 📂 Dataset Details
 
 - **569 samples**  
 - **30 numerical features**  
@@ -83,6 +82,7 @@ from sklearn.datasets import load_breast_cancer
 - Confusion matrix and classification report included  
 
 ---
+
 
 
 
